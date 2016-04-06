@@ -1,23 +1,23 @@
-## Cell Edge Detection in Fluorescent Images
+# Cell Edge Detection in Fluorescent Images
 Task: Detecting edges of cells in fluorescent images. Currently, two approaches are being investigated. 
  1. Otsu's Algorithm and Edge Detection Algorithms
  2. Using a Standard Deviation Filter 
 Codes have been written in MATLAB (R2015b)
 
-# Otsu's Algorithm and Edge Detection Algorithms
+## Otsu's Algorithm and Edge Detection Algorithms
 The *im2bw* function is used, where the argument for threshold is generated using [Otsu's Algorithm](https://en.wikipedia.org/wiki/Otsu%27s_method) using *graythresh* function.
 The edges lack accuracy and exclude some portion along the circumference of the cell. Similar attempts were also made using *Canny*, *Sobel* and *Prewitt* edge-detection algorithms. In this case the algorithms either catch noise from the background or fail to detect a continuous edge. In the former situation, the *bwareaopen* suffices to get rid of unwanted blobs of sizes smaller than the cell. However, to obtain a continuous edge, it becomes necessary to dilate the image which adds an error that is difficult to quantify. Also, at times, the edge merges with the noisy blobs.
 
 Possible solution: Use of thinning/opening/erosion. (Yet to be explored)
 
-# Using a Standard Deviation Filter 
+## Using a Standard Deviation Filter 
 A standard deviation filter was run through the image to enhance intensity of regions in the image having a significant variation of neighbourhood intensity. This image with an 'enhanced contrast' was then used to obtain a black and white image using Otsu's algorithm as described previously.
 
 
 Once the cell is detected, its area, perimeter and circularity can be found using the *regionprops* function. 
 
 
-## Background
+# Background Characterisation
 Image intensity was scaled from 0 to 1.
 Mean pixel intensity in ROIs of dimensions 150 x 150 (pixels) were analysed over time.
 <img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/ROI.jpg?raw=true">
