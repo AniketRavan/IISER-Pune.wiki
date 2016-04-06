@@ -2,7 +2,8 @@
 Task: Detecting edges of cells in fluorescent images. Currently, two approaches are being investigated. 
  1. Otsu's Algorithm and Edge Detection Algorithms
  2. Using a Standard Deviation Filter 
-Codes have been written in MATLAB (R2015b)
+
+All codes have been written in MATLAB (R2015b)
 
 ## Otsu's Algorithm and Edge Detection Algorithms
 The *im2bw* function is used, where the argument for threshold is generated using [Otsu's Algorithm](https://en.wikipedia.org/wiki/Otsu%27s_method) using *graythresh* function.
