@@ -12,3 +12,20 @@ Possible solution: Use of thinning/opening/erosion. (Yet to be explored)
 
 # Using a Standard Deviation Filter 
 A standard deviation filter was run through the image to enhance intensity of regions in the image having a significant variation of neighbourhood intensity. This image with an 'enhanced contrast' was then used to obtain a black and white image using Otsu's algorithm as described previously.
+
+
+Once the cell is detected, its area, perimeter and circularity can be found using the *regionprops* function. 
+## Background
+Image intensity was scaled from 0 to 1.
+Mean pixel intensity in ROIs of dimensions 150 x 150 (pixels) were analysed over time.
+<img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/ROI.jpg?raw=true">
+
+The deviation of each of these mean intensities from their mean has been plotted below:
+
+<img src="https://raw.githubusercontent.com/AniketRavan/IISER-Pune/01fbd4b4a08d0b4094adb75a0037a2d27e0fdeb7/40x-dic-egfp-pc12-ngfxy01c2.tif.jpg" width="450" height="320"> <img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/40x-dic-egfp-pc12-ngfxy02c2.tif.jpg?raw=true" width="450" height="320"> 
+
+<img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/40x-dic-egfp-pc12-ngfxy06c2.tif.jpg?raw=true" width="450" height="320"> <img src="https://github.com/AniketRavan/IISER-Pune/blob/Images/40x-dic-egfp-pc12-ngfxy07c2.tif.jpg?raw=true" width="450" height="320"> 
+
+
+
+
