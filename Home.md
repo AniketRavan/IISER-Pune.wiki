@@ -15,6 +15,8 @@ A standard deviation filter was run through the image to enhance intensity of re
 
 
 Once the cell is detected, its area, perimeter and circularity can be found using the *regionprops* function. 
+
+
 ## Background
 Image intensity was scaled from 0 to 1.
 Mean pixel intensity in ROIs of dimensions 150 x 150 (pixels) were analysed over time.
